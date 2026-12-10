@@ -8,7 +8,7 @@ function Footer() {
             <div className='container'>
             <div className='row mt-5'>
                 <div className='col'>
-                    <img src="media/images/logo.svg" style={{width:"50%"}}/>
+                    <img src="media/images/logo.svg" alt="Zerodha" style={{width:"50%"}}/>
                     <p>
                         &copy; 2010 - 2024, Not Zerodha Broking Ltd. All rights reserved
                     </p>
@@ -30,28 +30,28 @@ function Footer() {
                 
                 <div className='col'>
                     <p className='mx-3'>Company</p>
-                    <a href="">About</a><br/>
-                    <a href="">Products</a><br/>
-                    <a href="">Pricing</a><br/>
-                    <a href="">Referal programme</a><br/>
-                    <a href="">Carrers</a><br/>
-                    <a href="">Zerodha.tech</a><br/>
-                    <a href="">Press & media</a><br/>
-                    <a href="">Zerodha cares (CSR)</a><br/>
+                    <a href="/about">About</a><br/>
+                    <a href="/product">Products</a><br/>
+                    <a href="/pricing">Pricing</a><br/>
+                    <a href="https://zerodha.com/referral/">Referal programme</a><br/>
+                    <a href="https://zerodha.com/careers/">Carrers</a><br/>
+                    <a href="https://zerodha.tech/">Zerodha.tech</a><br/>
+                    <a href="https://zerodha.com/media/">Press & media</a><br/>
+                    <a href="https://zerodha.com/csr/">Zerodha cares (CSR)</a><br/>
                 </div>
                 <div className='col'>
                     <p className='mx-3'>Support</p>
-                    <a href="">contact</a><br/>
-                    <a href="">Support portal</a><br/>
-                    <a href="">Z-contact blog</a><br/>
-                    <a href="">List of Charges</a><br/>
-                    <a href="">Downloads & resource</a><br/>
+                    <a href="/support">contact</a><br/>
+                    <a href="https://support.zerodha.com/">Support portal</a><br/>
+                    <a href="https://zerodha.com/z-connect/">Z-contact blog</a><br/>
+                    <a href="https://zerodha.com/charges/">List of Charges</a><br/>
+                    <a href="https://zerodha.com/resources/">Downloads & resource</a><br/>
                 </div>
                 <div className='col'>
                     <p className='mx-3'>Account</p>
-                    <a href="">Open an account</a><br/>
-                    <a href="">Fund transfer</a><br/>
-                    <a href="">60 day challenge</a><br/>
+                    <a href="/signup">Open an account</a><br/>
+                    <a href="https://support.zerodha.com/category/funds/adding-funds">Fund transfer</a><br/>
+                    <a href="https://zerodha.com/60-day-challenge/">60 day challenge</a><br/>
                 </div>
             </div>
 
@@ -104,13 +104,13 @@ function Footer() {
         </div>
         
     <div className='footer-icon ml-3'> 
-        <a href="">NSE</a>
-        <a href="">BSE</a>
-        <a href="">MCX</a>
-        <a href="">Terms and conditions</a>
-        <a href="">Policies and procedures</a>
-        <a href="">privacy Policy</a>
-        <a href="">Disclosure</a>
+        <a href="https://www.nseindia.com/">NSE</a>
+        <a href="https://www.bseindia.com/">BSE</a>
+        <a href="https://www.mcxindia.com/">MCX</a>
+        <a href="https://zerodha.com/terms-and-conditions/">Terms and conditions</a>
+        <a href="https://zerodha.com/policies-and-procedures/">Policies and procedures</a>
+        <a href="https://zerodha.com/privacy-policy/">privacy Policy</a>
+        <a href="https://zerodha.com/disclosure/">Disclosure</a>
     </div>
     </div>
         </footer>

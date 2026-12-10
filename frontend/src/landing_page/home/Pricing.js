@@ -9,7 +9,7 @@ function Pricing() {
                      <p>We pioneered the concept of discount broking and price
                         transparency in India. Flat fees and no hidden charges.
                      </p>
-                     <a href="" className="mx-5" style={{textDecoration:"none"}}>See pricing <i class="fa-solid fa-right-long"></i></a>
+                     <a href="/pricing" className="mx-5" style={{textDecoration:"none"}}>See pricing <i class="fa-solid fa-right-long"></i></a>
                 </div>
                 <div className='col-2'></div>
                 <div className='col-6 mb-5'>
